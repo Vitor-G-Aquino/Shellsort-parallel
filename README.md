@@ -7,7 +7,7 @@ No caso do código dado pela Sexta Maratona de Programação Paralela, o maior c
 Para tanto, utilizamos a API OpenMP em C.
 
 ## Ambiente de Testes
-O computador utilizado para os testes possui 8 GB de memória RAM LPDDR5 de 5500 MT/s e o processador AMD Ryzen 5 7520U, o qual possui:
+O computador utilizado para os testes possui 8 GB de memória RAM LPDDR5 de 5500 MT/s, o sistema operacional EndeavourOS (base Arch) e o processador AMD Ryzen 5 7520U, o qual possui:
 + Núcleos: 4
 + Threads: 8
 + Cache L3: 4 MB
