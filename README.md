@@ -4,7 +4,7 @@
 Shellsort é uma otimização do Insertion Sort, em que o algorítmo separa o vetor em "pulos" (gerando subvetores) cada vez menores, até que, com intervalo 1, a última iteração seja um insertion sort padrão.
 
 No caso do código dado pela Sexta Maratona de Programação Paralela, o maior custo computacional paralelizável (mais detalhes nos comentários no código) está na função shell_sort_pass() do arquivo shellsort.c, que realiza uma iteração do shellsort, dado um intervalo para os "pulos". Portanto, como cada subvetor em iterações maiores que 1 é ordenado de forma independente, podemos fazer uma distribuição de carga entre threads, em que cada uma cuida de um subvetor.
-Para tanto, utilizamos a API OpenMP em C 
+Para tanto, utilizamos a API OpenMP em C.
 
 ## Ambiente de Testes
 O computador utilizado para os testes possui 8 GB de memória RAM LPDDR5 de 5500 MT/s e o processador AMD Ryzen 5 7520U, o qual possui:
